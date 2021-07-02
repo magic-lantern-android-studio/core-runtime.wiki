@@ -1,4 +1,4 @@
-This page provides information on developing the Magic Lantern Android Studio mlert library.
+This page provides information on developing the Magic Lantern Android Studio **mlert.jar** library.
 
 # Table of Contents
 
